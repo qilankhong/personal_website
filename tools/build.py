@@ -247,8 +247,8 @@ def build_home():
 
 def build_research():
     p1 = ("<h4>Hybrid Consumer Identity in Ghanaian Fashion: The Coexistence of Sustainable and Fast-Fashion Consumption Among Young Adults</h4>"
-          "<p class=\"meta\">Johns Hopkins University (Pioneer Research Institute) · Summer to Fall 2026</p>"
-          "<p>In the Pioneer Research Institute, I worked with a Johns Hopkins University professor to produce a cross-sectional study combining a literature review and online survey to investigate the existence of a hybrid consumer in Ghana that integrates both sustainable and fast-fashion clothing into their identity. With a personal interest in the sustainability of fashion and interning for a textile sustainability nonprofit, Unkara Fashion Collective, I directly drew on my own experiences and questions about the tension between ethical values and everyday consumer choices when developing my research topic.</p>"
+          "<p class=\"meta\">Unkara Fashion Collective · Summer to Fall 2026</p>"
+          "<p>During my internship at Unkara Fashion Collective, a textile sustainability nonprofit, I grew interested in the tension between consumers’ ethical values and everyday purchasing decisions. Grounded in Consumer Culture Theory and informed by these observations, I conducted a cross-sectional study combining a literature review and survey to investigate the existence of a hybrid consumer identity in Ghana that integrates both sustainable and fast-fashion consumption.</p>"
           + shot("research-ghana-survey", "Survey charts from the Ghanaian fashion study", "Snapshot of primary survey data from ~160 participants")
           + btn("Read it here!", "https://docs.google.com/document/d/1C-m4gjO5XDZR9Du6J9tVdPWnFCYGEW_X/edit?usp=sharing&ouid=107115511025543877695&rtpof=true&sd=true"))
     p2 = ("<h4>Understanding Sectoral Responses to Tariff Uncertainty via a High-Dimensional Mediation Analysis</h4>"
