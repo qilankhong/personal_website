@@ -261,16 +261,6 @@ def build_research():
           + btn("Read it on Genomics Insight (NHGRI)", "https://www.unlockinglifescode.org/genomics-insights/environmental-and-genetic-influences-alcohol-use-disorder"))
     body = grid(cell(p1, "1 / 5"), cell(p2, "5 / 9"), cell(p3, "9 / -1"), RULE)
     body += grid(
-        cell("<h4>Technical &amp; Research Preparation</h4>"
-             "<p><strong>Mathematical Elements of AI</strong></p>"
-             "<p class=\"meta\">Harvard University (Pre-College Program) · Summer 2025</p>"
-             "<p>Four weeks exploring the mathematics behind neural networks through multivariable calculus and linear algebra. I implemented gradient descent and backpropagation from scratch before training CNNs on MNIST and CIFAR, reaching 99.6%+ classification accuracy. For my final project, I trained a computer-vision model to identify playing cards and integrated it into a functioning Blackjack game.</p>",
-             "1 / 6"),
-        cell(collage(shot("research-harvard", "Harvard Pre-College class group photo", ar="1 / 1"),
-                     shot("research-harvard-training", "Laptop showing the card classifier training", "Training the card classifier", ar="2 / 3"),
-                     cols="1.8fr 1fr"), "7 / -1"),
-        RULE)
-    body += grid(
         cell("<h4>Other research-related programs</h4>"
              '<ul class="programs">'
              '<li><p><a href="https://globalyouth.wharton.upenn.edu/programs-courses/mgmt-0001-principles-of-management/" target="_blank" rel="noopener"><strong>Wharton Global Youth Program, MGMT 0001</strong></a>: Principles of Management (Fall 2025). Analyzed business strategy through case studies including Trader Joe’s and Gong Cha; final project examined Uber’s failed China expansion and proposed a localized “Build + Borrow” strategy.</p></li>'
