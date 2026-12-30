@@ -194,7 +194,6 @@ def page(filename, title, description, body, og_image="headshot", banner=""):
 <footer class="site-footer" id="contact">
   <h4>Contact Me</h4>
   <p><a href="mailto:qilan.k.hong@gmail.com">qilan.k.hong@gmail.com</a></p>
-  <p><a href="tel:+14159289558">+1 (415) 928-9558</a></p>
   <p>San Gabriel, California</p>
 </footer>
 <script src="assets/js/site.js" defer></script>
