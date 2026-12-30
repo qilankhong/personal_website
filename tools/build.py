@@ -86,14 +86,14 @@ def stats(*items):
 
 STATS = {
     "index.html": stats(
-        stat("3", "research papers, 2 published", "research.html"),
+        stat("3", "research papers, 1 published", "research.html"),
         stat("Top 1%", "Blue Ocean finalist out of 12,000+ students", "awards.html"),
-        stat("600+", "people reached through 20+ Leaf by Leaf workshops", "leaf-by-leaf.html"),
+        stat("700+", "people reached through 35+ Leaf by Leaf workshops", "leaf-by-leaf.html"),
         stat("$5,700", "in grants and fellowship funding", "vermighty.html"),
         stat("2nd", "of 3,000 at the GNEC Hackathon", "awards.html"),
         stat("14", "years of classical piano", "creative-athletic.html")),
     "research.html": stats(
-        stat("3", "research papers"), stat("2", "published"),
+        stat("3", "research papers"), stat("1", "published"),
         stat("~160", "survey participants in Ghana"), stat("99.6%+", "accuracy training CNNs at Harvard")),
     "awards.html": stats(
         stat("Top 1%", "of 12,000+ students from 163 countries"), stat("2nd", "of 3,000 hackathon participants"),
@@ -102,7 +102,7 @@ STATS = {
         stat("$700", "in funding from the Sabrina Zhang Award"), stat("2", "composting stages: heat first, then worms"),
         stat("Top 100", "global finalist, Blue Ocean Competition")),
     "leaf-by-leaf.html": stats(
-        stat("20+", "workshops designed and led"), stat("600+", "people reached"),
+        stat("35+", "workshops designed and led"), stat("700+", "people reached"),
         stat("$5,000", "Dragon Kim Foundation funding"), stat("1", "original children’s book, published")),
     "leadership.html": stats(
         stat("600+", "finalist presentations judged for GNEC"), stat("3", "partner countries for Global Voices"),
@@ -252,7 +252,7 @@ def build_research():
           + shot("research-ghana-survey", "Survey charts from the Ghanaian fashion study", "Snapshot of primary survey data from ~160 participants")
           + btn("Read it here!", "https://docs.google.com/document/d/1C-m4gjO5XDZR9Du6J9tVdPWnFCYGEW_X/edit?usp=sharing&ouid=107115511025543877695&rtpof=true&sd=true"))
     p2 = ("<h4>Understanding Sectoral Responses to Tariff Uncertainty via a High-Dimensional Mediation Analysis</h4>"
-          "<p class=\"meta\">Penn State University (Prof. Runze Li) · 2025 - Present · <em>published</em></p>"
+          "<p class=\"meta\">Penn State University (Prof. Runze Li) · 2025 - Present · <em>preprint, under review</em></p>"
           "<p>Driven by my interest in how environmental and economic changes alter market behavior, I worked with Dr. Runze Li to examine sectoral stock-market responses to tariff uncertainty in 2025. Using R and Python, I constructed a panel dataset of 125,697 ticker-day observations across 503 S&amp;P 500 companies and engineered 214 candidate mediators from 43 accounting variables. I employed high-dimensional mediation analysis to identify and quantify the financial mechanisms underlying differences in sector level market responses.</p>"
           + btn("Read it on arXiv", "https://doi.org/10.48550/arXiv.2609.33881"))
     p3 = ("<h4>Environmental and Genetic Influences in Alcohol Use Disorder</h4>"
@@ -347,7 +347,7 @@ def build_lbl():
     body = grid(cell('<p class="statement">I co-founded Leaf by Leaf after noticing that children were often told what foods were healthy without being given much ownership over those choices. I developed our hands-on approach around <u>planting, caring for, and ultimately choosing whether to try food they grew themselves</u>.</p>', "1 / 12"),
                 cell(btn("Visit Leaf by Leaf’s website here to learn more about my work!", "https://www.leaf-by-leaf.org/home"), "1 / -1", None, "center"))
     body += '<div class="spacer"></div>'
-    left = ("<p>I designed and led <strong>20+ workshops</strong> across schools, youth centers, a rescue mission, a children’s museum, and community events, <strong>reaching 600+ people</strong>.</p>"
+    left = ("<p>I designed and led <strong>35+ workshops</strong> across schools, youth centers, a rescue mission, a children’s museum, and community events, <strong>reaching 700+ people</strong>.</p>"
             + collage(shot("lbl-workshop-class", "A class posing with their Leaf by Leaf growing kits", ar="4 / 5"),
                       shot("lbl-virtual", "Leading a virtual workshop from a laptop", ar="4 / 5"))
             + '<p class="cap">Leading hands-on workshops, in-person and virtually!</p>'
@@ -369,7 +369,7 @@ def build_lbl():
                       + '<p class="cap">Featured in CBS News</p>'
                       + '<p><a href="https://www.youtube.com/watch?v=zIxP-wy2kek" target="_blank" rel="noopener"><strong>Full News Snippet Here!</strong></a></p>', "7 / 12"))
     page("leaf-by-leaf.html", "Leaf by Leaf",
-         "Leaf by Leaf, co-founded by Qilan (Kelland) Hong: 20+ hands-on growing workshops reaching 600+ people, an original children’s book and take-home growing kits.",
+         "Leaf by Leaf, co-founded by Qilan (Kelland) Hong: 35+ hands-on growing workshops reaching 700+ people, an original children’s book and take-home growing kits.",
          body, "lbl-workshop-teaching", hero("lbl-hero", "Leaf by Leaf", "Co-Founder · 2025 - Present"))
 
 
