@@ -90,13 +90,13 @@ STATS = {
         stat("Top 1%", "Blue Ocean finalist out of 12,000+ students", "awards.html"),
         stat("700+", "people reached through 35+ Leaf by Leaf workshops", "leaf-by-leaf.html"),
         stat("$5,700", "in grants and fellowship funding", "vermighty.html"),
-        stat("2nd", "of 3,000 at the GNEC Hackathon", "awards.html"),
+        stat("2nd", "of 1,006 at the GNEC Hackathon", "awards.html"),
         stat("14", "years of classical piano", "creative-athletic.html")),
     "research.html": stats(
         stat("3", "research papers"), stat("1", "published"),
         stat("~160", "survey participants in Ghana"), stat("99.6%+", "accuracy training CNNs at Harvard")),
     "awards.html": stats(
-        stat("Top 1%", "of 12,000+ students from 163 countries"), stat("2nd", "of 3,000 hackathon participants"),
+        stat("Top 1%", "of 12,000+ students from 163 countries"), stat("2nd", "of 1,006 hackathon participants"),
         stat("3", "Scholastic awards out of ~110,000 entrants"), stat("$700", "school grant for Vermighty")),
     "vermighty.html": stats(
         stat("$700", "in funding from the Sabrina Zhang Award"), stat("2", "composting stages: heat first, then worms"),
@@ -301,7 +301,7 @@ def build_awards():
                   collage(shot("award-mun-delegate", "Receiving the Outstanding Delegate award on stage", ar="4 / 3"),
                           shot("award-mun-group", "Polytechnic Model UN delegation", ar="4 / 3")))
     body += grid(cell("<h4>2nd Place, GNEC Hackathon</h4><p class=\"meta\">Global NGO Executive Committee · Grade 10</p>"
-                      "<p>Selected out of 3,000 participants for \"TarantulaX,\" a solar-powered reverse osmosis drone. I've since stayed on with GNEC as a partnerships coordinator and a judge.</p>"
+                      "<p>Selected out of 1,006 participants for \"TarantulaX,\" a solar-powered reverse osmosis drone. I've since stayed on with GNEC as a partnerships coordinator and a judge.</p>"
                       + btn("Check out TarantulaX!", "https://devpost.com/software/tarantulax"), "1 / 7"),
                  cell(shot("award-drone", "Line drawing of the TarantulaX drone", "Drone Design"), "8 / 11"))
     page("awards.html", "Awards",
